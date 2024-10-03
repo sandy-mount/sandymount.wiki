@@ -17,7 +17,7 @@ In the current Nostr ecosystem, user profiles are often overwritten by different
 4. **Profiles can also be stored locally in `.nostr/pubkey/`.**
    - This allows for offline or local-only usage, with the ability to sync later.
 
-5. **New revisions should be stored in Git.**
+5. **Optionally, new revisions should be stored in Git.**
    - Profiles can be versioned using Git, providing a history of changes and the ability to roll back or compare versions.
 
 6. **Sign changes in state with your private key.**
