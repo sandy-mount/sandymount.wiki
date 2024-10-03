@@ -35,5 +35,12 @@ In the current Nostr ecosystem, user profiles are often overwritten by different
 10. **Allow extensibility and links to other items and lists.**
    - The profile system should be flexible, allowing users to link to other resources (such as lists, contact directories, or other personal data) and extend their profiles with additional fields as needed.
 
+## JSON format
+
+The json should either:
+
+- be a single JSON object
+- be an array of objects where item[0] is the profile
+- other items in the array are reserved for meta data
 
 (c) 2024 Project Sandymount
