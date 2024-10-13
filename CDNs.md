@@ -10,3 +10,4 @@ rdflib
 
 nostr-tools
 - import nostrTools from 'https://cdn.jsdelivr.net/npm/nostr-tools@2.8.0/+esm'
+- https://unpkg.com/nostr-tools/lib/nostr.bundle.js
