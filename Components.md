@@ -1,3 +1,3 @@
-NavBar
-NabBarLogin
-SideBar
+- NavBar
+- NabBarLogin
+- SideBar
