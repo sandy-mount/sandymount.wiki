@@ -7,3 +7,6 @@ secp256k1
 
 rdflib
 - https://unpkg.com/rdflib@2.2.35/dist/rdflib.min.js
+
+nostr-tools
+- import nostrTools from 'https://cdn.jsdelivr.net/npm/nostr-tools@2.8.0/+esm'
