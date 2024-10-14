@@ -1,4 +1,6 @@
 rdflib
--  solid ui
--    solid logic
--      solid panes
+- solid ui
+- solid logic
+- solid panes
+
+JSS
