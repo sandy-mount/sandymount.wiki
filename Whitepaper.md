@@ -1,7 +1,6 @@
 # Sandymount: A Decentralized Web Application Framework for Nostr
 
 Melvin Carvalho
-melvin@nostr.app
 
 ## Abstract
 
