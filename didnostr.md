@@ -45,7 +45,7 @@ Example:
   "id": "did:nostr:npub1xyz...",
   "verificationMethod": [{
     "id": "did:nostr:npub1xyz...#key1",
-    "type": "SchnorrVerification2023",
+    "type": "SchnorrVerification2025",
     "controller": "did:nostr:npub1xyz...",
     "publicKey": "..."
   }],
