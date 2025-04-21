@@ -34,10 +34,10 @@ This separation of authorship (`originTxo`) and binding (`currentTxo`) allows cr
   "@context": "https://schema.org",
   "@type": "DigitalDocument",
   "creator": "did:nostr:f0af42172c8e8ba1bb2b1629736ae43cd9eb94e85a9ba3f08120c09ad60902d7",
-  "name": "Free to Do as We Tell You",
   "description": "A cinematic image of a robotic sentinel eye above a dystopian city.",
   "image": "https://nosdav.net/f0af41696ddd61a55efa6bf843054138372e4a7ac60fb80974af77d6f57ef1ba/public/images/eye.png",
-  "originTxo": "txo:tbtc4:7a96034dd6ed9c0e4c7eb9e7f9a2e657b6c0433ce9562d54be0bcbc38b0e3a68:0",
+  "name": "Free to Do as We Tell You",
+  "originTxo": "txo:tbtc4:7a96034dd6ed9c0e4c7eb9e7f9a2e657b6c0433ce9562d54be0bcbc38b0e3a68:0"
 },
 {
   "@id": "txo:tbtc4:7a96034dd6ed9c0e4c7eb9e7f9a2e657b6c0433ce9562d54be0bcbc38b0e3a68:0",
