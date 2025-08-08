@@ -69,3 +69,5 @@
 - scrobbling
 - torrents
 - webtorrent
+- nosdav
+- solid lite
