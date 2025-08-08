@@ -63,3 +63,9 @@
 - verifiable history
 - proper change control
 - decentralized data linking
+- decentralized git
+- create agent or repo from seed
+- ngit
+- scrobbling
+- torrents
+- webtorrent
