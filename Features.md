@@ -25,4 +25,6 @@
 - extensible
 - different executable styles
 - works behind a firewall
-
+- wallets
+- profiles
+- large action models
