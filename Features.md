@@ -42,3 +42,10 @@
 - Authz
 - Linked Web Storage
 - Scalability
+- Multi Chain
+- NFTs
+- Issue Currency
+- Media
+- Paid torrents
+- Git bundle
+- Pay for nano services
