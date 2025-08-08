@@ -49,3 +49,8 @@
 - Paid torrents
 - Git bundle
 - Pay for nano services
+- mind mapping
+- super app
+- single sign on
+- oidc
+- URIs as first class
