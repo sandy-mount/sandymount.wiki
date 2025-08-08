@@ -30,3 +30,6 @@
 - large action models
 - sub agents
 - web operating system
+- webcredits
+- gamestr
+- glyphs
