@@ -1,0 +1,28 @@
+- nostr
+- storage
+- smart contracts
+- ai integration
+- clone apps
+- git mark
+- web ledgers
+- reponsive js apps
+- data islands
+- dynamic js
+- agents
+- a2a, mcp integration
+- process events from anywhere
+- autonomous agents
+- DAOs
+- can live anywhere, portable
+- solid integration
+- linked data and objects
+- payments
+- cross chain swaps
+- save forever and notary
+- activity pub integratoin
+- inboxes
+- invites
+- extensible
+- different executable styles
+- works behind a firewall
+
