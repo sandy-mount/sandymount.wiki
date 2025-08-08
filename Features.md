@@ -71,3 +71,7 @@
 - webtorrent
 - nosdav
 - solid lite
+- playlists
+- beacon
+- testnet
+- rgb
