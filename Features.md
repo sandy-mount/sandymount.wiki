@@ -56,3 +56,7 @@
 - URIs as first class
 - CI/CD
 - agent builders
+- swarms
+- emergent
+- taskify
+- markbook
