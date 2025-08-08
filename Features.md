@@ -60,3 +60,6 @@
 - emergent
 - taskify
 - markbook
+- verifiable history
+- proper change control
+- decentralized data linking
