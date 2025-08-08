@@ -33,3 +33,11 @@
 - webcredits
 - gamestr
 - glyphs
+- DIDs
+- VCs
+- Schnorr Auth
+- Encryption
+- Encrypted chat
+- Payments
+- Authz
+- Linked Web Storage
