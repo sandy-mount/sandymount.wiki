@@ -75,3 +75,6 @@
 - beacon
 - testnet
 - rgb
+- webstore
+- ics
+- web OS
